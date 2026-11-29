@@ -1,11 +1,13 @@
 [
   {
     "title": "Woman head",
-    "image": "images/work1.jpg"
+    "image": "images/work1.jpg",
+    "category": "Figura Humana"
   },
   {
     "title": "Flower Girl 2",
-    "image": "images/work2.jpg"
+    "image": "images/work2.jpg",
+    "category": "Figura Humana"
   },
   {
     "title": "Ruined",
@@ -17,7 +19,8 @@
   },
   {
     "title": "Covid head",
-    "image": "images/work5.jpg"
+    "image": "images/work5.jpg",
+    "category": "Figura Humana"
   },
   {
     "title": "Suculent",
