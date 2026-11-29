@@ -1,0 +1,60 @@
+media:
+  input: images/uploads
+  output: /images/uploads
+  extensions: [jpg, jpeg, png, webp]
+content:
+  - name: homepage
+    label: Página inicial
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: heroImage
+        label: Fotografia de capa
+        type: image
+      - name: countryLabel
+        label: Pequeno texto sobre o nome
+        type: string
+      - name: name
+        label: Nome (aceita quebra de linha com <br>)
+        type: string
+      - name: profession
+        label: Profissão
+        type: string
+      - name: introTitle
+        label: Título da galeria
+        type: string
+      - name: introText
+        label: Texto de introdução
+        type: text
+      - name: aboutImage
+        label: Fotografia da secção About
+        type: image
+      - name: aboutTitle
+        label: Título da biografia
+        type: string
+      - name: aboutText
+        label: Biografia
+        type: text
+      - name: footerName
+        label: Nome no rodapé
+        type: string
+      - name: footerLine1
+        label: Linha 1 do rodapé
+        type: string
+      - name: footerLine2
+        label: Linha 2 do rodapé
+        type: string
+  - name: works
+    label: Esculturas
+    type: file
+    path: content/works.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Nome da escultura
+        type: string
+      - name: image
+        label: Fotografia
+        type: image
