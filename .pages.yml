@@ -58,3 +58,8 @@ content:
       - name: image
         label: Fotografia
         type: image
+      - name: category
+        label: Categoria
+        type: select
+        options:
+          values: [Pedra, Madeira, Assemblage, Figura Humana, Cenografia]
