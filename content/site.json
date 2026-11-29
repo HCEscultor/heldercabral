@@ -1,11 +1,11 @@
 {
-  "heroImage": "/images/hero.jpg",
+  "heroImage": "images/hero.jpg",
   "countryLabel": "PORTUGAL",
   "name": "HELDER<br>CABRAL",
   "profession": "SCULPTOR",
   "introTitle": "Selected Works",
   "introText": "A selection of recent sculptures in stone, wood and assemblage.",
-  "aboutImage": "/images/me.jpg",
+  "aboutImage": "images/me.jpg",
   "aboutTitle": "About",
   "aboutText": "Portuguese sculptor working across stone, wood and reclaimed materials. My practice explores memory, architecture, symbolism and the transformation of natural materials into contemporary forms.",
   "footerName": "Helder Cabral",
