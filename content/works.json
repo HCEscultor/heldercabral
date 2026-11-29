@@ -1,26 +1,26 @@
 [
   {
     "title": "Woman head",
-    "image": "/images/work1.jpg"
+    "image": "images/work1.jpg"
   },
   {
     "title": "Flower girl sitting",
-    "image": "/images/work2.jpg"
+    "image": "images/work2.jpg"
   },
   {
     "title": "Ruined",
-    "image": "/images/work3.jpg"
+    "image": "images/work3.jpg"
   },
   {
     "title": "Eco",
-    "image": "/images/work4.jpg"
+    "image": "images/work4.jpg"
   },
   {
     "title": "Covid head",
-    "image": "/images/work5.jpg"
+    "image": "images/work5.jpg"
   },
   {
     "title": "Suculent",
-    "image": "/images/work6.jpg"
+    "image": "images/work6.jpg"
   }
 ]
