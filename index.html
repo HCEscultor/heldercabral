@@ -8,6 +8,10 @@
 </head>
 <body>
 <header class="hero">
+  <nav class="siteNav" aria-label="Main navigation">
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#sobre">About</a>
+  </nav>
   <div class="heroText">
     <div class="small">PORTUGAL</div>
     <h1>HELDER<br>CABRAL</h1>
@@ -15,11 +19,19 @@
   </div>
 </header>
 <main>
-  <section class="intro">
-    <h2>Selected Works</h2>
-    <p>A selection of recent sculptures in stone, wood and assemblage.</p>
+  <section class="intro" id="trabalhos">
+    <h2>Trabalhos</h2>
+    <p>A selection of sculptures in stone, wood, assemblage and scenography.</p>
   </section>
-  <section class="grid">
+  <nav class="workFilters" aria-label="Filtrar trabalhos">
+    <button type="button" class="active" data-category="all" aria-pressed="true">Todos</button>
+    <button type="button" data-category="Pedra" aria-pressed="false">Pedra</button>
+    <button type="button" data-category="Madeira" aria-pressed="false">Madeira</button>
+    <button type="button" data-category="Assemblage" aria-pressed="false">Assemblage</button>
+    <button type="button" data-category="Figura Humana" aria-pressed="false">Figura Humana</button>
+    <button type="button" data-category="Cenografia" aria-pressed="false">Cenografia</button>
+  </nav>
+  <section class="grid" aria-live="polite">
     <article><img src="images/work1.jpg" alt="Woman head"><h3>Woman head</h3></article>
     <article><img src="images/work2.jpg" alt="Flower girl sitting"><h3>Flower girl sitting</h3></article>
     <article><img src="images/work3.jpg" alt="Ruined"><h3>Ruined</h3></article>
@@ -27,7 +39,7 @@
     <article><img src="images/work5.jpg" alt="Covid head"><h3>Covid head</h3></article>
     <article><img src="images/work6.jpg" alt="Suculent"><h3>Suculent</h3></article>
   </section>
-  <section class="about">
+  <section class="about" id="sobre">
     <img src="images/me.jpg" alt="Portrait of the artist">
     <div>
       <h2>About</h2>
