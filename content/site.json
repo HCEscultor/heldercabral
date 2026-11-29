@@ -1,0 +1,51 @@
+{
+  "language": "en",
+  "hero": {
+    "country": "PORTUGAL",
+    "name": "HELDER\nCABRAL",
+    "role": "SCULPTOR",
+    "image": "images/hero.jpg"
+  },
+  "intro": {
+    "title": "Selected Works",
+    "description": "A selection of recent sculptures in stone, wood and assemblage."
+  },
+  "works": [
+    {
+      "image": "images/work1.jpg",
+      "title": "Woman head"
+    },
+    {
+      "image": "images/work2.jpg",
+      "title": "Flower girl sitting"
+    },
+    {
+      "image": "images/work3.jpg",
+      "title": "Ruined"
+    },
+    {
+      "image": "images/work4.jpg",
+      "title": "Eco"
+    },
+    {
+      "image": "images/work5.jpg",
+      "title": "Covid head"
+    },
+    {
+      "image": "images/work6.jpg",
+      "title": "Suculent"
+    }
+  ],
+  "about": {
+    "title": "About",
+    "image": "images/me.jpg",
+    "text": "Portuguese sculptor working across stone, wood and reclaimed materials. My practice explores memory, architecture, symbolism and the transformation of natural materials into contemporary forms."
+  },
+  "footer": {
+    "title": "Helder Cabral",
+    "website": "heldercabral.art",
+    "instagram": "",
+    "youtube": "https://www.youtube.com/@heldercabral7",
+    "email": ""
+  }
+}
