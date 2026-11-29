@@ -11,11 +11,13 @@
   },
   {
     "title": "Ruined",
-    "image": "images/work3.jpg"
+    "image": "images/work3.jpg",
+    "category": "Figura Humana"
   },
   {
     "title": "Eco",
-    "image": "images/work4.jpg"
+    "image": "images/work4.jpg",
+    "category": "Figura Humana"
   },
   {
     "title": "Covid head",
@@ -24,6 +26,7 @@
   },
   {
     "title": "Suculent",
-    "image": "images/work6.jpg"
+    "image": "images/work6.jpg",
+    "category": "Pedra"
   }
 ]
