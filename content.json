@@ -1,0 +1,61 @@
+{
+  "artist": "Helder Cabral",
+  "eyebrow": "Escultor · Portugal",
+  "introTitle": "Obras selecionadas",
+  "introText": "Escultura em pedra, madeira e materiais recuperados. Forma, memória e matéria em transformação.",
+  "aboutTitle": "Sobre",
+  "aboutText": "Escultor português, trabalha entre a pedra, a madeira e materiais recuperados. A sua prática explora a memória, a arquitetura, o simbolismo e a transformação da matéria natural em formas contemporâneas.",
+  "email": "",
+  "instagram": "",
+  "youtube": "",
+  "works": [
+    {
+      "id": "w1",
+      "title": "Woman head",
+      "category": "Pedra",
+      "year": "",
+      "image": "images/work1.jpg",
+      "description": ""
+    },
+    {
+      "id": "w2",
+      "title": "Flower girl sitting",
+      "category": "Figura Humana",
+      "year": "",
+      "image": "images/work2.jpg",
+      "description": ""
+    },
+    {
+      "id": "w3",
+      "title": "Ruined",
+      "category": "Madeira",
+      "year": "",
+      "image": "images/work3.jpg",
+      "description": ""
+    },
+    {
+      "id": "w4",
+      "title": "Eco",
+      "category": "Assemblage",
+      "year": "",
+      "image": "images/work4.jpg",
+      "description": ""
+    },
+    {
+      "id": "w5",
+      "title": "Covid head",
+      "category": "Pedra",
+      "year": "",
+      "image": "images/work5.jpg",
+      "description": ""
+    },
+    {
+      "id": "w6",
+      "title": "Suculent",
+      "category": "Pedra",
+      "year": "",
+      "image": "images/work6.jpg",
+      "description": ""
+    }
+  ]
+}
